@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Control A. Web 2010-2011</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 8px;
+            color: black;
+        }
+
+        h1 {
+            margin: 8px 0 12px 0;
+            font-size: 30px;
+        }
+
+        ol {
+            margin-top: 0;
+            margin-bottom: 10px;
+            padding-left: 32px;
+        }
+
+        a {
+            color: purple;
+        }
+
+        .titol-taula {
+            margin: 0 0 4px 0;
+            text-align: center;
+        }
+
+        table.taula {
+            width: 100%;
+            border: 1px solid #ccc;
+            border-collapse: separate;
+            border-spacing: 2px;
+            table-layout: fixed;
+        }
+
+        table.taula td {
+            padding: 2px;
+        }
+
+        .formulari    { background-color: blue;    height: 165px; text-align: center; vertical-align: top; }
+        .estils       { background-color: red;     height: 41px;  text-align: left; }
+        .enllacos     { background-color: gray;    height: 41px;  text-align: right; }
+        .ordenades    { background-color: #ff0050; height: 162px; text-align: left; vertical-align: top; }
+        .desordenades { background-color: #00ff55; height: 162px; text-align: left; vertical-align: bottom; }
+        .altra-taula  { background-color: yellow;  height: 162px; text-align: center; vertical-align: top; }
+        .imatge       { background-color: #5700ed; height: 83px;  text-align: center; }
+        .codi         { background-color: #aabbcc; height: 20px;  text-align: center; }
+    </style>
+</head>
+
+<body>
+    <h1>Menú</h1>
+
+    <ol>
+        <li><a href="#taula-a">Taula A. Estructura</a></li>
+        <li><a href="#taula-b">Taula B. Resultat</a></li>
+        <li><a href="#objecte">Objecte Insertat</a></li>
+    </ol>
+
+    <p class="titol-taula" id="taula-a">Taula A. Estructura</p>
+
+    <table class="taula">
+        <colgroup>
+            <col style="width: 37%">
+            <col style="width: 29%">
+            <col style="width: 34%">
+        </colgroup>
+
+        <tr>
+            <td class="formulari" rowspan="3">Aquí va el formulari</td>
+            <td class="estils" colspan="2">Aquí provar alguns estils de lletres</td>
+        </tr>
+
+        <tr>
+            <td class="enllacos" colspan="2">Aquí provar tots els tipus d'enllaços</td>
+        </tr>
+
+        <tr>
+            <td class="ordenades" rowspan="2">Exemple de llistes ordenades</td>
+            <td class="desordenades" rowspan="2">Exemple de llistes desordenades</td>
+        </tr>
+
+        <tr>
+            <td class="altra-taula" rowspan="2" id="taula-b">Inserirem un altre taula</td>
+        </tr>
+
+        <tr>
+            <td class="imatge" colspan="2" id="objecte">Inserirem una imatge</td>
+        </tr>
+
+        <tr>
+            <td class="codi" colspan="3">Aquí hi anirà el codi font</td>
+        </tr>
+    </table>
+</body>
+</html>
