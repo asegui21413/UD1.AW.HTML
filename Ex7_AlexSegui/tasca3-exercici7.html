@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<title>Control A. Web 2010-2011 Tasca3</title>
+</head>
+<body>
+
+<center>
+<p>Taula B. Resultat</p>
+
+<table border="1" width="830" cellspacing="1" cellpadding="4">
+
+<tr>
+<td rowspan="3" width="31%" bgcolor="blue" align="center" valign="top">
+<h3>Formulari</h3>
+<form name="f1">
+Nom: <input type="text" name="nom" size="9"><br>
+Fi: <input type="text" name="fi" size="9"><br>
+SOB: <textarea name="sob" rows="2" cols="9"></textarea><br>
+Professió:
+<input type="checkbox" name="estudiant" checked> Estudiant
+<input type="checkbox" name="treballa"> Treballa<br>
+Estat Civil:
+<input type="radio" name="civil" value="si"> Sí
+<input type="radio" name="civil" value="no" checked> No<br>
+Edat:
+<select name="edat">
+<option>Entre 16 i 20</option>
+<option>Entre 21 i 30</option>
+<option>Més de 30</option>
+</select><br>
+<input type="button" value="Enviar">
+<input type="reset" value="Borrar">
+</form>
+</td>
+
+<td colspan="2" bgcolor="red">
+<h3>Aquí provar tots els estils de lletres</h3>
+<b>Negreta</b> <i>Itàlica</i> <u>marcada</u> <em>Destacada</em> "Entre comes" <small>Lletra petita</small> <strong>Remarcada</strong> log<sub>o</sub> = 1; m<sup>2</sup>
+</td>
+</tr>
+
+<tr>
+<td colspan="2" bgcolor="gray" align="right">
+<h3>Aquí provar tots els tipus d'enllaços</h3>
+<a href="#">Tornar al menu</a> | <a href="#">Tornar a la Taula A. Estructura</a> | <a href="http://www.google.com">Google</a> | <a href="#">Calendari</a>
+</td>
+</tr>
+
+<tr>
+<td rowspan="2" bgcolor="#ff0055" valign="top">
+<h3>Exemple de llistes ordenades</h3>
+<ol>
+<li>Aplicacions Web</li>
+<li>Sistemes operatius en xarxa</li>
+<li>Seguretat</li>
+<li>Bases de dades</li>
+</ol>
+</td>
+<td rowspan="2" bgcolor="#00ff55">
+<h3>Exemple de llistes desordenades</h3>
+<ul>
+<li>Aplicacions Web</li>
+<li>Sistemes operatius en xarxa</li>
+<li>Seguretat</li>
+<li>Bases de dades</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td rowspan="2" bgcolor="yellow" align="center" valign="top">
+<h3>Inserirem un altre taula</h3>
+Taula<br>Prova
+<table border="1" cellspacing="0" cellpadding="2" bgcolor="#ffff99">
+<tr>
+<td colspan="2">A</td>
+<td rowspan="2">B</td>
+<td rowspan="2">C</td>
+<td>D</td>
+</tr>
+<tr>
+<td rowspan="2" colspan="2">E</td>
+<td rowspan="2">F</td>
+</tr>
+<tr>
+<td rowspan="2" colspan="2">G</td>
+</tr>
+<tr>
+<td>H</td>
+<td>I</td>
+<td>J</td>
+</tr>
+</table>
+</td>
+</tr>
+
+<tr>
+<td colspan="2" bgcolor="#6600ff" align="center">
+<h3>Imatge</h3>
+<img src="imatge.svg" width="170" height="70" alt="imatge">
+</td>
+</tr>
+
+<tr>
+<td colspan="3" bgcolor="#aabbcc" align="center">
+<h3>Aquí hi anirà el codi font</h3>
+<font size="1"><code>function comprovar(){ if (document.f1.nom.value==""){alert("Això no potser!"); return 0;} }</code></font>
+</td>
+</tr>
+
+</table>
+</center>
+
+</body>
+</html>
